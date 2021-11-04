@@ -7,7 +7,8 @@ First up, I decided I had to put a little more effort into my level’s vertical
 
 ![](https://github.com/Briantheboy/Hells-Wonderland/blob/main/images/verticality.png)
 
+
 A thing that I honestly wasn’t shocked by was that my lighting score hadn’t changed. I had bumped into a nasty bug when running my stage on applications outside of Trenchbroom that caused the lighting in my map to be...screwed up. In that, everything was too bright. For that reason, I completely agree with the people for giving me a “6.75” for lighting, which is the exact same score I had received on the previous playtest. Being determined to not let history repeat itself, I worked to not only fix the bug, but also make stage’s lighting better and more immersive than ever. Some of the suggestions playtesters had for new lighting opportunities were ones I had already had, but I used their suggestions as fuel to make myself work extra hard to make certain aspects really stand out. For example, one person suggested making the large ruby in the middle of the stage glow. I was already trying to do that, but I made sure to experiment a bit with its glow to make it a little brighter and more noticeable to the player (in a good way, of course).
 
-https://github.com/Briantheboy/Hells-Wonderland/blob/main/images/lighting.png
+![](https://github.com/Briantheboy/Hells-Wonderland/blob/main/images/lighting.png)
 *This was the exact score I had received for Playtest #2 and #3. I needed to act on this immediately!*
